@@ -27,6 +27,9 @@ isomorphism, on 16 and 17 vertices. See
 | 10 | 55 | **47** |
 | 11 | 66 | **53** |
 
+The sequence of minimum edge counts by treewidth, based on this work, is
+listed in the OEIS as [A401471](https://oeis.org/A401471).
+
 For every $k \le 7$, the clique is optimal for the number of edges. At $k=7$,
 the 12-vertex graph $F$ also attains the minimum of 28 edges.
 
